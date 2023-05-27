@@ -11,7 +11,6 @@ First, check that your invidious instance is set up properly by opening a browse
 ```
 
 Find the "videoThumbnails" field. It should look similar to this:
-```
 
 ```
  "videoThumbnails": [
