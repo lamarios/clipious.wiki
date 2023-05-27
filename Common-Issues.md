@@ -1,6 +1,4 @@
-# Common Issues
-
-## Video thumbnails not working
+# Video thumbnails not working
 
 If the invidious isn't configured properly, thumbnails won't display and video can't be played.
 
