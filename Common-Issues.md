@@ -26,6 +26,7 @@ Find the "videoThumbnails" field. It should look similar to this:
 ```
 
 If the url is not a full url, there is an issue with your instance configuration. For it to work properly, make sure that the following two invidious parameters are set properly. Here's what expected:
+
 ```
 # The external port is the port you use to access the instance via your web browser.
 # If you don't specify a port in your browser set it to 80 if you use http or 443 if you use https
