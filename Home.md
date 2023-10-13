@@ -1,1 +1,1 @@
-Welcome to the clipious wiki!
+[Common issues](https://github.com/lamarios/clipious/wiki/Common-Issues)
