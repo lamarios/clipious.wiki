@@ -31,3 +31,11 @@ external_port: 443
 # the domain name of your invidious instance, if you usually just use the ip address of your server, that would work to.
 domain: mydomainname.com  
 ```
+
+
+# Can't subscribe to channel, add video to a playlist and similar issues
+
+If you logged in using the token method, there might be an issue with the permissions you got from your invidious server (see [opened issue on invidious](https://github.com/iv-org/invidious/issues/4200)) that might cause problems. To fix this, there are two ways:
+
+- You need to be logged in to your invidious instance on the web browser before triggering the logging in via token
+- Log in using the cookie method
